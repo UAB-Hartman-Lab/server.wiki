@@ -27,4 +27,4 @@ List of wrappers to update:
 14. r_compile_gtf
 
 
-As I mentioned in the screenshot, I will soon remove the prepended programming language, when I do so I will update the table above. I encourage others to update it with improvements. When it is finished I'll implement the changes all at once since it requires changing many references simultaneously.
+As I mentioned in the screenshot, when I remove the prepended programming language, I will update the table above. I encourage others to also update it with improvements. When it is finished I'll implement the changes all at once since it requires changing many references simultaneously.

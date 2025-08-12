@@ -4,7 +4,11 @@ In the [`qhtcp` repository](https://github.com/UAB-Hartman-Lab/qhtcp) I've creat
 
 We can use this document to rename and improve the descriptions of existing wrappers and script filenames.
 
-List of wrappers to update:
+As I mentioned in the screenshot, when I remove the prepended programming language, I will update the table above. I encourage others to also update it with improvements. When it is finished I'll implement the changes all at once since it requires changing many references simultaneously.
+
+Generally, the filename and wrapper name should stay in sync for clarity.
+
+Current list of wrappers to update:
 
 1. calculate_interaction_zscores
   * new name: 
@@ -26,5 +30,3 @@ List of wrappers to update:
 13. py_gtf_concat
 14. r_compile_gtf
 
-
-As I mentioned in the screenshot, when I remove the prepended programming language, I will update the table above. I encourage others to also update it with improvements. When it is finished I'll implement the changes all at once since it requires changing many references simultaneously.

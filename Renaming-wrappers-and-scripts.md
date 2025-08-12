@@ -1,6 +1,6 @@
 In the [`qhtcp` repository](https://github.com/UAB-Hartman-Lab/qhtcp) I've created a new discussion:
 
-<img width="923" height="872" alt="image" src="https://github.com/user-attachments/assets/46019316-ddd9-4ba8-a4a2-ca8ee254519b" />
+<img width="916" height="459" alt="image" src="https://github.com/user-attachments/assets/4e2a68c5-d744-4f01-afe6-9f613d73ee36" />
 
 We can use this document to rename and improve the descriptions of existing wrappers and script filenames.
 

@@ -1,0 +1,2 @@
+1. Acquire license from the [UAB Mathworks portal](https://www.mathworks.com/academia/tah-portal/university-of-alabama-at-birmingham-678600.html).
+2. [Instructions to install offline (network) MATLAB license.](https://www.mathworks.com/matlabcentral/answers/105854-how-can-i-install-matlab-or-other-mathworks-products-on-an-offline-machine)
